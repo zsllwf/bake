@@ -1,0 +1,4 @@
+bake
+bake.o
+filespot.o
+recipe.scm
